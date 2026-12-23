@@ -478,6 +478,40 @@ a { color: inherit; text-decoration: none; }
 .auth-switch a:hover { text-decoration: underline; }
 
 /* ------------------------------------------------------------------ */
+/* Content Pages (Terms, Privacy)                                      */
+/* ------------------------------------------------------------------ */
+
+.content-section {
+    padding: 5rem 2rem;
+    min-height: calc(100vh - 60px - 100px);
+}
+
+.content-inner {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.content-title {
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    color: var(--ink);
+    margin-bottom: 2rem;
+}
+
+.content-inner h3 {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    color: var(--ink);
+    margin: 2rem 0 1rem;
+}
+
+.content-inner p {
+    color: var(--ink-muted);
+    margin-bottom: 1rem;
+    line-height: 1.8;
+}
+
+/* ------------------------------------------------------------------ */
 /* Footer                                                              */
 /* ------------------------------------------------------------------ */
 
@@ -505,6 +539,18 @@ a { color: inherit; text-decoration: none; }
 .footer-copy {
     font-size: 0.8rem;
     color: var(--ink-faint);
+    margin-bottom: 0.5rem;
+}
+
+.footer-nav-link {
+    font-size: 0.75rem;
+    color: var(--ink-faint);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footer-nav-link:hover {
+    color: var(--paper);
 }
 
 /* ------------------------------------------------------------------ */
