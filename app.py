@@ -39,6 +39,11 @@ def logout():
     return "Logout — coming in Step 3"
 
 
+@app.route("/terms")
+def terms():
+    return render_template("terms.html")
+
+
 @app.route("/profile")
 def profile():
     return "Profile page — coming in Step 4"
